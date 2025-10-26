@@ -1,0 +1,144 @@
+/* Background Image */
+body {
+    background-image: url('https://images.pexels.com/photos/213172/pexels-photo-213172.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=750&w=1260');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+}
+
+/* Glassmorphism Effect for Columns */
+.glass-column {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* Card Header Glass Effect */
+.glass-header {
+    background: rgba(255, 255, 255, 0.2) !important;
+    backdrop-filter: blur(10px) !important;
+    -webkit-backdrop-filter: blur(10px) !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3) !important;
+}
+
+/* Card Body Glass Effect */
+.glass-body {
+    background: rgba(255, 255, 255, 0.05) !important;
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+}
+
+/* Card Footer Glass Effect */
+.glass-footer {
+    background: rgba(255, 255, 255, 0.1) !important;
+    backdrop-filter: blur(10px) !important;
+    -webkit-backdrop-filter: blur(10px) !important;
+    border-top: 1px solid rgba(255, 255, 255, 0.2) !important;
+}
+
+/* Task Card Glass Effect */
+.glass-task {
+    background: rgba(255, 255, 255, 0.25) !important;
+    backdrop-filter: blur(10px) !important;
+    -webkit-backdrop-filter: blur(10px) !important;
+    border: 1px solid rgba(255, 255, 255, 0.3) !important;
+    box-shadow: 0 4px 16px 0 rgba(31, 38, 135, 0.2) !important;
+}
+
+/* Task Card Hover Effect */
+.glass-task:hover {
+    background: rgba(255, 255, 255, 0.35) !important;
+    box-shadow: 0 8px 24px 0 rgba(31, 38, 135, 0.3) !important;
+    transform: translateY(-2px);
+    transition: all 0.3s ease;
+}
+
+/* Dragging Over Effect */
+.drag-over {
+    background: rgba(255, 255, 255, 0.3) !important;
+    border: 2px dashed rgba(255, 255, 255, 0.5) !important;
+}
+
+/* Container Glass Effect */
+.glass-container {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+}
+
+/* Text Color for Glass Effect */
+.glass-text-white {
+    color: #ffffff !important;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* Button Glass Effect */
+.glass-button {
+    background: rgb(115 149 35 / 20%) !important;
+    backdrop-filter: blur(10px) !important;
+    -webkit-backdrop-filter: blur(10px) !important;
+    border: 1px solid rgba(255, 255, 255, 0.3) !important;
+    color: #ffffff !important;
+    box-shadow: 0 4px 12px 0 rgba(31, 38, 135, 0.3) !important;
+}
+
+.glass-button:hover {
+    background: rgba(255, 255, 255, 0.3) !important;
+    border-color: rgba(255, 255, 255, 0.5) !important;
+    color: #ffffff !important;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px 0 rgba(31, 38, 135, 0.4) !important;
+}
+
+/* Modal Glass Effect */
+.glass-modal {
+    background: rgba(255, 255, 255, 0.2) !important;
+    backdrop-filter: blur(20px) !important;
+    -webkit-backdrop-filter: blur(20px) !important;
+    border: 1px solid rgba(255, 255, 255, 0.3) !important;
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37) !important;
+}
+
+.modal-content {
+    background-color: #9eaf946e;
+}
+
+/* Header and Title Glass Effect */
+h2.glass-title {
+    color: #ffffff !important;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+    font-weight: bold;
+}
+
+/* Placeholder Text */
+.glass-placeholder {
+    color: rgba(255, 255, 255, 0.7) !important;
+}
+
+/* Scrollbar Styling */
+.glass-body::-webkit-scrollbar {
+    width: 8px;
+}
+
+.glass-body::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+}
+
+.glass-body::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.3);
+    border-radius: 10px;
+}
+
+.glass-body::-webkit-scrollbar-thumb:hover {
+    background: rgba(255, 255, 255, 0.5);
+}
