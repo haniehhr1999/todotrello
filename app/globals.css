@@ -2,6 +2,7 @@
     box-sizing: border-box;
     padding: 0;
     margin: 0;
+    box-shadow: none !important;
 }
 
 html,
@@ -27,4 +28,18 @@ a {
         --background-start-rgb: 0, 0, 0;
         --background-end-rgb: 0, 0, 0;
     }
+}
+
+
+.add_task_btn{
+    background-color: rgb(93, 93, 184) !important;
+}
+
+.add_column_btn{
+    background-color: rgb(93, 184, 143) !important;
+}
+
+.card_box{
+    border: 1px solid gray !important;
+    background-color: rgb(250, 204, 204) !important;
 }

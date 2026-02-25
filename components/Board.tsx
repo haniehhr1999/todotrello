@@ -200,7 +200,7 @@ export default function Board() {
         <h2 className="mb-0 glass-title">Todo Board</h2>
         <Button
           variant="success"
-          className="glass-button glass-text-white"
+          className=" add_column_btn"
           onClick={() => setShowAddColumnModal(true)}
         >
           + Add Column

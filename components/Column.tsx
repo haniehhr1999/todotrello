@@ -50,7 +50,7 @@ export default function Column({
   };
 
   return (
-    <Card className="h-100 glass-column">
+    <Card className="h-100 glass-column card_box">
       <Card.Header className="glass-header glass-text-white">
         <div className="d-flex justify-content-between align-items-center">
           {isEditingTitle ? (
@@ -135,8 +135,8 @@ export default function Column({
       <Card.Footer className="glass-footer">
         {!showAddForm ? (
           <Button
-            variant="outline-primary"
-            className="w-100 glass-button glass-text-white"
+            // variant="outline-primary"
+            className="w-100  glass-text-white add_task_btn"
             onClick={() => setShowAddForm(true)}
           >
             + Add Task
